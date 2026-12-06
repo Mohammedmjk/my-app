@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Android build outputs and machine-local config
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/www/
+android/keystore.properties
+android/keystore/

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- cord -->
+    <path
+        android:strokeColor="#B8893C"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,24 L54,40" />
+
+    <!-- lamp shade -->
+    <path
+        android:fillColor="#B8893C"
+        android:pathData="M41,40 L67,40 L60,55 L48,55 Z" />
+
+    <!-- light rays -->
+    <path
+        android:strokeColor="#E4C687"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M54,59 L54,64 M45,60 L42,64 M63,60 L66,64" />
+
+    <!-- open book, left page -->
+    <path
+        android:fillColor="#F7F0E3"
+        android:pathData="M32,84 Q43,75 54,81 L54,66 Q43,60 32,67 Z" />
+
+    <!-- open book, right page -->
+    <path
+        android:fillColor="#F3E7CE"
+        android:pathData="M76,84 Q65,75 54,81 L54,66 Q65,60 76,67 Z" />
+</vector>

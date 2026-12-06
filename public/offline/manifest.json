@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-05",
+  "voice": "Charon",
+  "pace": "contemplative",
+  "sections": {
+    "sec-01-muqaddima-1": { "file": "offline/audio/sec-01-muqaddima-1.mp3", "bytes": 2428416, "durationSeconds": 405 },
+    "sec-03-khutba": { "file": "offline/audio/sec-03-khutba.mp3", "bytes": 1723824, "durationSeconds": 287 },
+    "sec-04-m1-ghayb": { "file": "offline/audio/sec-04-m1-ghayb.mp3", "bytes": 2065968, "durationSeconds": 344 },
+    "sec-05-m1-fayd": { "file": "offline/audio/sec-05-m1-fayd.mp3", "bytes": 2605392, "durationSeconds": 434 },
+    "sec-06-m1-asma": { "file": "offline/audio/sec-06-m1-asma.mp3", "bytes": 2956320, "durationSeconds": 493 },
+    "sec-07-m1-qadi-saeed": { "file": "offline/audio/sec-07-m1-qadi-saeed.mp3", "bytes": 3185660, "durationSeconds": 531 },
+    "sec-08-m1-khilafa-qadr": { "file": "offline/audio/sec-08-m1-khilafa-qadr.mp3", "bytes": 1019952, "durationSeconds": 170 },
+    "sec-09-m1-marayi-ama": { "file": "offline/audio/sec-09-m1-marayi-ama.mp3", "bytes": 1645920, "durationSeconds": 274 },
+    "sec-13-m2-m1-mashia": { "file": "offline/audio/sec-13-m2-m1-mashia.mp3", "bytes": 4001184, "durationSeconds": 667 }
+  }
+}
